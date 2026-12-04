@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tattva app</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2c120c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tattva">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Jost:wght@300;400;500;600&family=Rozha+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<aside class="side">
+  <p class="dev">तत्त्व</p>
+  <h1>The Tattva app</h1>
+  <p>Installs from the browser on any phone: open this link on the phone, then choose “Add to Home screen”.</p>
+  <p><a href="../">Website</a> · <a href="../admin/">Owner panel</a> · <a href="../hub/">All three</a></p>
+  <small>Concept by Kavimir. Design preview: nothing reaches the restaurant yet.</small>
+</aside>
+<div id="phone">
+  <div id="screen"></div>
+  <div id="bagbar"></div>
+  <nav id="tabs" aria-label="App sections"></nav>
+  <div id="layer"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<script src="../assets/data.js"></script>
+<script src="../assets/core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
